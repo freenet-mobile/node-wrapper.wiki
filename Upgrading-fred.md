@@ -20,4 +20,6 @@ Build the project locally and run tests.
 
 Review and merge.
 
-3. Check jitpack (https://jitpack.io/#freenet-mobile/node-wrapper/0.11) that builds the package.
+3. Create a new release via Github: https://github.com/freenet-mobile/node-wrapper/releases/new
+
+4. Check jitpack (https://jitpack.io/#freenet-mobile/node-wrapper/0.11) that builds the package.
